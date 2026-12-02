@@ -9,3 +9,5 @@
 
 # Git Best Practices
 ## 1. Make clear commit messages
+
+Happy coding! #glhf
