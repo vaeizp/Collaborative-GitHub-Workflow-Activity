@@ -10,4 +10,6 @@ Helpful Learning Resources
 
 # Git Best Practices
 ## 1. Make clear commit messages
+
+Happy coding! #glhf
 Good luck have fun coding :D
