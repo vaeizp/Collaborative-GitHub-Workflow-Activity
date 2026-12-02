@@ -10,3 +10,4 @@ Helpful Learning Resources
 
 # Git Best Practices
 ## 1. Make clear commit messages
+Good luck have fun coding :D
