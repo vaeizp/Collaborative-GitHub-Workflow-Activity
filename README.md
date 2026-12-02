@@ -7,3 +7,6 @@
 ### programming will be easy as pie!
 
 Helpful Learning Resources
+
+# Git Best Practices
+## 1. Make clear commit messages
