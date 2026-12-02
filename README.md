@@ -5,3 +5,7 @@
 ## Why does this exist?
 ### Coding is hard, and very difficult to understand when you aren't familiarized with the necessary information. With this project,
 ### programming will be easy as pie!
+
+
+# Git Best Practices
+## 1. Make clear commit messages
